@@ -1,6 +1,6 @@
 # Welcome to the erBnB wiki!
 
-API Routes
+[API Routes](https://github.com/eomcikus/erBnB/wiki/API-Routes)
 
 Database Schema
 
