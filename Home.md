@@ -6,4 +6,4 @@ Database Schema
 
 Feature List
 
-Redux Store State
+[Redux Store State](https://github.com/eomcikus/erBnB/wiki/Redux-Store-State)
