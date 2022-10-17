@@ -2,7 +2,7 @@
 
 [API Routes](https://github.com/eomcikus/erBnB/wiki/API-Routes)
 
-Database Schema
+[Database Schema](https://github.com/eomcikus/erBnB/wiki/Database-Schema)
 
 Feature List
 
